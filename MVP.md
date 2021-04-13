@@ -15,3 +15,6 @@ We will work on:
 
 In this order. Each step has been reduced to MVP, delaying integrations to e-post, cvr/cpr validation, access for boardmembers and more. See drawing below.
 
+![](https://aarhuskommune-my.sharepoint.com/:i:/g/personal/lilosti_aarhus_dk/EUT4DT2Zg3BDn8Ut8miJ-iMBjpm2C1EV9scLLJqk-orsyA)
+
+
