@@ -1,4 +1,4 @@
-We have decided on a plan moving forward. We will work towards a MVP, and have decided how to get there.
+We (Line and Kasper) have decided on a plan moving forward. We will work towards a MVP, and have decided how to get there.
 
 This means that we have prioritized with focus on get at system to work along with manual processes (continuing the way they are done already). 
 
