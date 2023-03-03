@@ -1,0 +1,1 @@
+“2905690000” har en adresse, jf. <https://nsek.dmzwebstgitk03.itkdev.dk/case/new/apply-identifier-data?type=CPR&identifier=2905690000>
